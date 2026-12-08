@@ -56,12 +56,12 @@ export default function Home() {
             </p>
 
             <p className="animate-in delay-3 mt-5 text-base leading-7 text-muted sm:text-lg">
-              My experience spans mechanical design, robotics, precision
-              metrology, and instrumentation. I am particularly interested in
-              exploring particle and nuclear physics and developing a deeper
-              understanding of their practical applications. I enjoy applying
-              physics and engineering principles to build practical systems
-              and am eager to expand my experience in these fields.
+              My experience spans embedded systems, electronics, precision
+              instrumentation, and data processing. I am particularly interested in machine learning and its
+              applications to hardware and sensing systems, and I enjoy
+              applying physics and engineering principles to build practical,
+              data-driven systems. I am eager to deepen my experience in
+              electrical engineering and ML.
             </p>
 
             <div className="animate-in delay-4 mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
@@ -81,15 +81,15 @@ export default function Home() {
             </div>
 
             <div className="animate-in delay-4 mono-label mt-8 flex flex-wrap gap-x-4 gap-y-2 text-xs text-muted sm:mt-10 sm:gap-x-5">
-              <span>Mechanical Design</span>
+              <span>Machine Learning</span>
               <span className="text-[var(--accent)]">•</span>
-              <span>Robotics</span>
+              <span>Embedded Systems</span>
               <span className="text-[var(--accent)]">•</span>
-              <span>CAD</span>
+              <span>Circuit Design</span>
               <span className="text-[var(--accent)]">•</span>
-              <span>Metrology</span>
+              <span>Digital Logic</span>
               <span className="text-[var(--accent)]">•</span>
-              <span>Rapid Prototyping</span>
+              <span>Data Processing</span>
             </div>
           </div>
 
@@ -111,154 +111,166 @@ export default function Home() {
         id="projects"
         className="mx-auto max-w-6xl px-8 sm:px-10 md:px-10"
       >
-        <p className="mono-label mt-10 text-xs text-[var(--accent-secondary)] sm:mt-12">
-          / PROJECTS
-        </p>
 
-        <div className="mt-6 grid gap-6 md:grid-cols-2">
+      <p className="mono-label mt-10 text-xs text-[var(--accent-secondary)] sm:mt-12">
+        / PROJECTS
+      </p>
 
-          <Link
-            href="/projects/pcb1"
-            className="project-card block rounded-xl p-6 sm:p-10"
-          >
-            <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
-              <img
-                src="/pcb1.png"
-                alt="PCB temp"
-                className="h-full w-full object-contain"
-              />
-            </div>
+      <div className="mt-6 grid gap-6 md:grid-cols-2">
 
-            <h3 className="gradient-text text-2xl font-semibold">
-              STM32-Based Dual Temperature Monitor
-            </h3>
+        {/* Computer Vision */}
+        <Link
+          href="/projects/hand-gesture"
+          className="project-card block rounded-xl p-6 sm:p-10"
+        >
+          <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
+            <img
+              src="/hand-gesture.png"
+              alt="Computer Vision Hand Gesture Recognition"
+              className="h-full w-full object-contain"
+            />
+          </div>
 
-            <p className="mt-4 leading-relaxed text-muted">
-              Designed a custom PCB in Altium featuring an STM32 microcontroller for temperature monitoring within the Sabatier reactor system.
-              Integrated two MAX6675 thermocouple interface ICs over SPI, alongside voltage regulation, USB-C power, and SWD programming access.
-              Developed PCB layout and performing design rule checks to evaluate electrical connectivity, component placement, and manufacturability.
-            </p>
+          <h3 className="gradient-text text-2xl font-semibold">
+            Computer Vision Hand Gesture Recognition
+          </h3>
 
-            <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
-              PCB Design · Altium · STM-32 · Decoupling · SPI Communication 
-            </p>
-          </Link>
+          <p className="mt-4 leading-relaxed text-muted">
+            Developed a Python-based hand gesture recognition system using
+            OpenCV and MediaPipe to track hand landmarks through a live camera
+            feed. Extracted 3D hand landmark coordinates to build a custom
+            gesture dataset, then trained a machine learning classifier to
+            recognize hand gestures in real time.
+          </p>
 
-          <Link
-            href="/projects/fourBit"
-            className="project-card block rounded-xl p-6 sm:p-10"
-          >
-            <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
-              <img
-                src="/4main.jpeg"
-                alt="4Bit"
-                className="h-full w-full object-contain"
-              />
-            </div>
+          <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
+            Python · OpenCV · MediaPipe · Machine Learning · Computer Vision · PyTorch
+          </p>
+        </Link>
 
-            <h3 className="gradient-text text-2xl font-semibold">
-              4-Bit Transistor Network Binary Adder
-            </h3>
+        {/* Servo Motor Speed Controller */}
+        <Link
+          href="/projects/servo-control"
+          className="project-card block rounded-xl p-6 sm:p-10"
+        >
+          <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
+            <img
+              src="/servo-control.jpeg"
+              alt="Servo Motor Speed Controller"
+              className="h-full w-full object-contain"
+            />
+          </div>
 
-            <p className="mt-4 leading-relaxed text-muted">
-                Designed and built a functional 4-bit binary adder using discrete transistor-based 
-                logic gates on a breadboard. Prototyped and tested the transistor logic circuits using Falstad circuit simulation.
-                Implemented XOR and AND logic from individual NPN and PNP transistors and combined them into full-adder circuits 
-                to perform multi-bit binary addition. 
-            </p>
+          <h3 className="gradient-text text-2xl font-semibold">
+            Servo Motor Speed Controller
+          </h3>
 
-            <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
-              Digital Logic · Transistor Circuits · Boolean Logic · Falstad · Breadboard Prototyping
-            </p>
-          </Link>
+          <p className="mt-4 leading-relaxed text-muted">
+            Designed and implemented a closed-loop DC motor speed control system
+            using a phototransistor-based RPM sensor and discrete digital logic.
+            Developed signal processing and feedback circuitry to measure motor
+            speed, compare it against a reference setpoint, and adjust motor
+            operation to maintain the desired RPM.
+          </p>
 
-          <Link
-            href="/projects/lsm"
-            className="project-card block rounded-xl p-6 sm:p-10"
-          >
-            <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
-              <img
-                src="/lsm.jpeg"
-                alt="LSM"
-                className="h-full w-full object-contain"
-              />
-            </div>
+          <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
+            Electronics · Digital Logic · Feedback Control · Phototransistors · Circuit Design
+          </p>
+        </Link>
 
-            <h3 className="gradient-text text-2xl font-semibold">
-              Laser Scan Micrometer Automation
-            </h3>
+        {/* Temperature Monitor PCB */}
+        <Link
+          href="/projects/pcb1"
+          className="project-card block rounded-xl p-6 sm:p-10"
+        >
+          <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
+            <img
+              src="/pcb1.png"
+              alt="PCB temp"
+              className="h-full w-full object-contain"
+            />
+          </div>
 
-            <p className="mt-4 leading-relaxed text-muted">
-              Automated a LSM measurement workflow to streamline precision measurement and data collection. 
-              Developed a Python script to communicate with the instrument over serial communication, capture measurement 
-              readings, and automatically export results to Excel template, simplifying the 
-              workflow for future technicians.
-            </p>
+          <h3 className="gradient-text text-2xl font-semibold">
+            STM32-Based Dual Temperature Monitor
+          </h3>
 
-            <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
-              Python · Serial Communication · Excel Automation · Precision Metrology
-            </p>
-          </Link>
+          <p className="mt-4 leading-relaxed text-muted">
+            Designed a custom PCB in Altium featuring an STM32 microcontroller
+            for temperature monitoring within the Sabatier reactor system.
+            Integrated two MAX6675 thermocouple interface ICs over SPI,
+            alongside voltage regulation, USB-C power, and SWD programming access.
+            Developed PCB layout and performed design rule checks to evaluate
+            electrical connectivity, component placement, and manufacturability.
+          </p>
 
-          <Link
-            href="/projects/project-1"
-            className="project-card block rounded-xl p-6 sm:p-10"
-          >
-            <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
-              <img
-                src="/claw1.png"
-                alt="Claw"
-                className="h-full w-full object-contain"
-              />
-            </div>
+          <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
+            PCB Design · Altium · STM32 · Decoupling · SPI Communication
+          </p>
+        </Link>
 
-            <h3 className="gradient-text text-2xl font-semibold">
-              Automated Mechanical Claw
-            </h3>
+        {/* Laser Scan Micrometer */}
+        <Link
+          href="/projects/lsm"
+          className="project-card block rounded-xl p-6 sm:p-10"
+        >
+          <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
+            <img
+              src="/lsm.jpeg"
+              alt="LSM"
+              className="h-full w-full object-contain"
+            />
+          </div>
 
-            <p className="mt-4 leading-relaxed text-muted">
-              Designed and fabricated an automated mechanical claw capable of
-              detecting objects and triggering servo-controlled actuation.
-              Developed the mechanical structure using sheet metal and hand
-              tools, then programmed an Arduino to process ultrasonic sensor
-              input and control the servo motor.
-            </p>
+          <h3 className="gradient-text text-2xl font-semibold">
+            Laser Scan Micrometer Automation
+          </h3>
 
-            <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
-              C++ · Arduino · Engineering Drawing ·
-              Mechanical Fabrication
-            </p>
-          </Link>
+          <p className="mt-4 leading-relaxed text-muted">
+            Automated a LSM measurement workflow to streamline precision
+            measurement and data collection. Developed a Python script to
+            communicate with the instrument over serial communication, capture
+            measurement readings, and automatically export results to an Excel
+            template, simplifying the workflow for future technicians.
+          </p>
 
-          <Link
-            href="/projects/project-2"
-            className="project-card block rounded-xl p-6 sm:p-10"
-          >
-            <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
-              <img
-                src="/vexbot.JPG"
-                alt="vexbot"
-                className="h-full w-full object-contain"
-              />
-            </div>
+          <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
+            Python · Serial Communication · Excel Automation · Precision Metrology
+          </p>
+        </Link>
 
-            <h3 className="gradient-text text-2xl font-semibold">
-              VEX Robotics - Spin Up
-            </h3>
+        {/* VEX Robotics */}
+        <Link
+          href="/projects/project-2"
+          className="project-card block rounded-xl p-6 sm:p-10"
+        >
+          <div className="mx-auto mb-4 flex h-[220px] w-full max-w-[300px] items-center justify-center">
+            <img
+              src="/vexbot.JPG"
+              alt="vexbot"
+              className="h-full w-full object-contain"
+            />
+          </div>
 
-            <p className="mt-4 leading-relaxed text-muted">
-              Designed and built VEX robots for the Spin Up competition, developing drivetrain and 
-              catapult systems through CAD modeling and iterative prototyping. Used Fusion 360 to 
-              refine mechanical assemblies and improve robot performance, reliability, and efficiency.
-            </p>
+          <h3 className="gradient-text text-2xl font-semibold">
+            VEX Robotics - Spin Up
+          </h3>
 
-            <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
-              Fusion 360 · CAD · Mechanical Design · Subsystem Design · Iterative Design
-            </p>
-          </Link>
+          <p className="mt-4 leading-relaxed text-muted">
+            Designed and built VEX robots for the Spin Up competition,
+            developing drivetrain and catapult systems through CAD modeling
+            and iterative prototyping. Used Fusion 360 to refine mechanical
+            assemblies and improve robot performance, reliability, and efficiency.
+          </p>
 
-        </div>
+          <p className="mono-label mt-4 text-xs leading-relaxed text-[var(--accent-secondary)]">
+            Fusion 360 · CAD · Mechanical Design · Subsystem Design · Iterative Design
+          </p>
+        </Link>
+
+      </div>
       </section>
+
 
       {/* Contact */}
       <section
