@@ -32,27 +32,27 @@ export default function About() {
         </h1>
 
         {/* Intro Photos */}
-        <div className="animate-in delay-2 mt-8 grid items-center gap-4 md:grid-cols-3">
+        <div className="animate-in delay-2 mt-8 grid items-center justify-items-center gap-4 md:grid-cols-3">
           <img
             src="/caltech.jpeg"
             alt="Caltech"
-            className="glow-border mx-auto h-[250px] w-full rounded-xl object-contain sm:h-[350px] lg:h-[500px]"
+            className="glow-border mx-auto h-auto max-h-[250px] w-auto max-w-full rounded-xl object-contain sm:max-h-[350px] lg:max-h-[500px]"
           />
 
           <video
-            src="/robot.mp4"
+            src="/gestureDemo.mov"
             autoPlay
             muted
             loop
             playsInline
-            className="glow-border mx-auto h-[250px] w-full rounded-xl object-contain sm:h-[350px] lg:h-[500px]"
+            className="glow-border mx-auto h-auto max-h-[250px] w-auto max-w-full rounded-xl object-contain sm:max-h-[350px] lg:max-h-[500px]"
           >
           </video>
 
           <img
-            src="/pfp.jpeg"
-            alt="Me"
-            className="glow-border mx-auto h-[250px] w-full rounded-xl object-contain sm:h-[350px] lg:h-[500px]"
+            src="/pcb1.png"
+            alt="PCB"
+            className="glow-border mx-auto h-auto max-h-[250px] w-auto max-w-full rounded-xl object-contain sm:max-h-[350px] lg:max-h-[500px]"
           />
         </div>
 
@@ -75,7 +75,7 @@ export default function About() {
         </h2>
 
         <p className="mt-4 text-base leading-7 text-muted sm:text-xl">
-          Electrical engineering has increasingly become one of my strongest interests. Through my engineering projects and work with UBC’s Mars Colony Design Team, I have become fascinated by how electrical systems bring together hardware and software to make complex technologies work reliably. I especially enjoy understanding how signals, sensors, and embedded systems interact to control and monitor physical systems. What interests me most is the opportunity to design electrical systems that solve real-world problems, particularly in areas such as energy and advanced technology where reliability and efficiency are essential.
+          Electrical engineering has increasingly become one of my strongest interests. Through my engineering projects and work with UBC’s Mars Colony Design Team, I have become fascinated by how electrical systems bring together hardware and software to make complex technologies work reliably. I especially enjoy understanding how signals, sensors, and embedded systems interact to control and monitor physical systems, from building a closed-loop motor controller out of discrete components to training a neural network in PyTorch for my hand gesture recognition project, where raw webcam landmark data is turned into decisions in real time. To me, the two feel closely related: both take measurements from the physical world and use them to decide what should happen next. What interests me most is the opportunity to combine reliable electrical design with intelligent software to solve real-world problems, particularly in areas such as energy and advanced technology where reliability and efficiency are essential.
         </p>
 
         {/* Beyond Engineering */}
